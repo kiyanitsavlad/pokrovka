@@ -1,0 +1,9 @@
+node_modules/
+.openai/
+.env
+.env.*
+__pycache__/
+*.pyc
+Покровка.html
+offline.html
+*.log
